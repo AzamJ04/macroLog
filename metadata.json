@@ -1,0 +1,6 @@
+{
+  "name": "macroLog",
+  "description": "A minimal, lightning-fast private companion for tracking calorie intake, protein, and body weight entirely offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
